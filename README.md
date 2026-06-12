@@ -5,15 +5,17 @@
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Web+Applications;MERN+Stack+%7C+Spring+Boot+%7C+Cloud;AI-Powered+Apps+%26+Real-Time+Systems;Always+Learning%2C+Always+Shipping+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Applications+%F0%9F%9A%80;MERN+Stack+%7C+Spring+Boot+%7C+Cloud;AI-Powered+Apps+%26+Real-Time+Systems;3x+Internship+Graduate+%F0%9F%8F%86;Always+Learning%2C+Always+Shipping+%E2%9A%A1" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Profile Views & Followers -->
+<!-- Badges -->
 <img src="https://komarev.com/ghpvc/?username=sivaraman192&label=Profile+Views&color=7aa2f7&style=for-the-badge" alt="profile views" />
 &nbsp;
 <img src="https://img.shields.io/github/followers/sivaraman192?label=Followers&style=for-the-badge&color=bb9af7&labelColor=1a1b27" alt="followers" />
+&nbsp;
+<img src="https://img.shields.io/badge/Internships%20Completed-3-f7768e?style=for-the-badge&logo=checkmarx&logoColor=white" alt="internships" />
 
 </div>
 
@@ -25,15 +27,20 @@
 const sivaraman = {
   name        : "Sivaraman M",
   role        : "Full Stack Developer | Frontend Developer",
-  education   : "B.E CSE Graduate",
+  education   : "B.E CSE @ Prince Shri Venkateshwara Padmavathy Engineering College (2022–2026)",
   location    : "Jayankondam, Ariyalur, Tamil Nadu 🇮🇳",
   email       : "sivaraman.official13@gmail.com",
+  phone       : "+91 9342913781",
   github      : "github.com/sivaraman192",
+  languages   : ["Tamil 🇮🇳", "English 🌐"],
+
+  internships : 3,  // Cognifyz · Turingoo · Big-Si-Bucks
+  projects    : "5+ Full-Stack Real-World Applications",
 
   currentFocus: [
     "Advanced MERN Stack",
     "AI Integration into Web Apps",
-    "Cloud Deployment & DevOps",
+    "Cloud Deployment (GCP + Azure)",
     "System Design Patterns"
   ],
 
@@ -82,6 +89,7 @@ const sivaraman = {
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
@@ -121,31 +129,56 @@ const sivaraman = {
 
 ## 💼 Work Experience
 
+<div align="center">
+
+### 🏅 3 Internships Completed
+
+</div>
+
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>🔷 Web Development Intern</h3>
-      <b>Turingoo — Engineered by DECODE Technologies</b><br/>
+    <td width="33%" valign="top">
+      <h3>🔷 Web Dev Intern</h3>
+      <b>Turingoo</b><br/>
+      <sub>Engineered by DECODE Technologies</sub><br/>
       <code>Sep 2025 – Nov 2025</code>
       <ul>
         <li>Built & deployed <b>WINDX Website</b></li>
-        <li>Developed responsive UI components</li>
-        <li>Delivered production-ready React.js features</li>
+        <li>Responsive UI development</li>
+        <li>Production-ready React.js features</li>
       </ul>
+      <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/HTML/CSS-E34F26?style=flat-square&logo=html5&logoColor=white"/>
     </td>
-    <td width="50%" valign="top">
-      <h3>🔶 Software Development Intern</h3>
-      <b>Dharstec Solutions Pvt Ltd</b>
+    <td width="33%" valign="top">
+      <h3>🔶 Software Dev Intern</h3>
+      <b>Big-Si-Bucks</b><br/>
+      <sub>&nbsp;</sub><br/>
+      <code>2025</code>
       <ul>
-        <li>⛅ Weather Forecast Application</li>
-        <li>🤖 AI Chatbot</li>
-        <li>🌐 Company Portfolio Website</li>
-        <li>🩸 Blood Donation Finder</li>
-        <li>🌾 AgriConnect Platform</li>
+        <li>Full-stack application development</li>
+        <li>Real-world production projects</li>
+        <li>End-to-end feature delivery</li>
       </ul>
+      <img src="https://img.shields.io/badge/Full_Stack-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔹 Web Dev Intern</h3>
+      <b>Cognifyz Technologies</b><br/>
+      <sub>&nbsp;</sub><br/>
+      <code>1 Month</code>
+      <ul>
+        <li>Responsive landing page for internship program</li>
+        <li>Frontend design + backend integration</li>
+        <li>Real-world development experience</li>
+      </ul>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
     </td>
   </tr>
 </table>
+
+> 💡 Also completed multiple projects at **Dharstec Solutions Pvt Ltd** — Weather Forecast App · AI Chatbot · Company Portfolio · Blood Donation Finder · AgriConnect
 
 ---
 
@@ -229,9 +262,10 @@ const sivaraman = {
 
 <div align="center">
 
-| 🎓 Degree | 🏫 Institution | 📅 Year |
-|-----------|---------------|---------|
-| **B.E — Computer Science & Engineering** | Tamil Nadu, India | 2025 |
+| 🎓 Degree | 🏫 Institution | 📅 Duration |
+|-----------|---------------|-------------|
+| **B.E — Computer Science & Engineering** | Prince Shri Venkateshwara Padmavathy Engineering College | 2022 – 2026 |
+| **Higher Secondary (12th)** | Rajavignesh Higher Secondary School | Passed 2022 |
 
 </div>
 
@@ -243,7 +277,7 @@ const sivaraman = {
 
 ```
 ╔══════════════════════════════════════════════════════════╗
-║                    SKILL ROADMAP  2025                   ║
+║                    SKILL ROADMAP  2025–26                ║
 ╠══════════════════════════════════════════════════════════╣
 ║  🔵  Advanced MERN Stack     ████████░░  80%             ║
 ║  🟣  AI Integration          ██████░░░░  60%             ║
@@ -262,11 +296,12 @@ const sivaraman = {
 
 | 🏆 Achievement | 📌 Details |
 |----------------|-----------|
-| 💼 **Multiple Internships** | Turingoo · Dharstec Solutions |
+| 💼 **3 Internships Completed** | Cognifyz Technologies · Turingoo · Big-Si-Bucks |
 | 🌐 **Production-Ready Projects** | 5+ Full-Stack Real-World Applications |
 | 🤖 **AI-Powered Apps** | OpenAI · AI Event Recommendations · Chatbots |
 | ☁️ **Multi-Cloud Experience** | Google Cloud Platform + Microsoft Azure |
 | 📱 **Responsive UI** | Mobile-first, cross-browser production websites |
+| 🎓 **Currently Pursuing** | B.E CSE — Graduating 2026 |
 
 </div>
 
@@ -277,6 +312,8 @@ const sivaraman = {
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-sivaraman.official13@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sivaraman.official13@gmail.com)
+&nbsp;
+[![Phone](https://img.shields.io/badge/Phone-+91_9342913781-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919342913781)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-sivaraman192-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sivaraman192)
 &nbsp;
@@ -305,6 +342,6 @@ const sivaraman = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer&text=Thanks+for+visiting!+%F0%9F%91%8B&fontSize=24&fontColor=c0caf5&fontAlignY=65&animation=fadeIn" />
 
-<sub>⚡ <b>Sivaraman M</b> — Building the web, one commit at a time.</sub>
+<sub>⚡ <b>Sivaraman M</b> — 3 Internships · 5+ Projects · Building the web, one commit at a time.</sub>
 
 </div>
